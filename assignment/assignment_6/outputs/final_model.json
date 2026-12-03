@@ -1,0 +1,6 @@
+{
+  "selected_run": "unweighted",
+  "checkpoint": "unet_unweighted_best.pth",
+  "criterion": "validation mIoU",
+  "val_miou": 0.6662763003825716
+}

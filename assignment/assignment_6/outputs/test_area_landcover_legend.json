@@ -1,0 +1,44 @@
+{
+  "values": {
+    "0": {
+      "class": "Tree Canopy",
+      "source_codes": [
+        1
+      ],
+      "color": "#1b7837"
+    },
+    "1": {
+      "class": "Grass/Shrub",
+      "source_codes": [
+        2
+      ],
+      "color": "#a6dba0"
+    },
+    "2": {
+      "class": "Water",
+      "source_codes": [
+        4
+      ],
+      "color": "#2166ac"
+    },
+    "3": {
+      "class": "Building",
+      "source_codes": [
+        5
+      ],
+      "color": "#d6604d"
+    },
+    "4": {
+      "class": "Paved",
+      "source_codes": [
+        6,
+        7
+      ],
+      "color": "#969696"
+    }
+  },
+  "nodata": 255,
+  "crs": "EPSG:2272",
+  "pixel_size_ft": 2.0,
+  "model": "unet_unweighted_best.pth"
+}

@@ -1,0 +1,67 @@
+{
+  "seed": 42,
+  "split_seed": 42,
+  "classes": [
+    "Tree Canopy",
+    "Grass/Shrub",
+    "Water",
+    "Building",
+    "Paved"
+  ],
+  "source_to_class": {
+    "1": 0,
+    "2": 1,
+    "4": 2,
+    "5": 3,
+    "6": 4,
+    "7": 4
+  },
+  "ignored_source_codes": [
+    0,
+    3
+  ],
+  "ignore_index": 255,
+  "input_bands": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "normalization": {
+    "scale": "1/255",
+    "mean": [
+      0.578974723815918,
+      0.5620280504226685,
+      0.6247068047523499,
+      0.5466518998146057
+    ],
+    "std": [
+      0.22271859645843506,
+      0.21024015545845032,
+      0.17716935276985168,
+      0.17988508939743042
+    ]
+  },
+  "tile": 256,
+  "min_valid_frac": 0.3,
+  "block_tiles": 8,
+  "split_frac": {
+    "test": 0.15,
+    "val": 0.15,
+    "train": 0.7
+  },
+  "tiles": {
+    "train": 9188,
+    "val": 2132,
+    "test": 2241,
+    "buffer": 1696
+  },
+  "augmentation": "random rot90 + horizontal flip (train only, shared image/mask)",
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "lr_schedule": "ReduceLROnPlateau(max val mIoU, factor 0.5, patience 3)",
+  "batch_size": 16,
+  "max_epochs": 60,
+  "early_stopping_patience": 6,
+  "amp": true
+}
